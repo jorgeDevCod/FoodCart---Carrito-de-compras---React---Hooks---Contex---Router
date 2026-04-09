@@ -1,0 +1,17 @@
+.wrap  { display: inline-flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+
+.badge {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700; color: white;
+}
+
+.label { font-size: 11px; color: var(--text-dim); }
+
+/* Colores oficiales del Nutriscore */
+.grade_a { background: #1a7f37; }
+.grade_b { background: #85c93a; }
+.grade_c { background: #f5c800; color: #333; }
+.grade_d { background: #f07f00; }
+.grade_e { background: #e63312; }

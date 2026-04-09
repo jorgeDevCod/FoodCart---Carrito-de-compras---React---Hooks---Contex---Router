@@ -1,0 +1,128 @@
+.page { flex: 1; padding: 40px 24px; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 32px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+
+/* Lista de items */
+.itemList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  transition: border-color 0.2s;
+}
+.item:hover { border-color: var(--border); }
+
+.itemImg {
+  width: 72px;
+  height: 72px;
+  background: var(--surface2);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 28px;
+}
+.itemImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+
+.itemInfo { flex: 1; min-width: 0; }
+.itemName {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.itemBrand { font-size: 12px; color: var(--text-dim); }
+
+.itemActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.itemPrice {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.removeBtn {
+  background: none;
+  border: none;
+  color: var(--text-faint);
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+  transition: color 0.2s;
+}
+.removeBtn:hover { color: var(--error); }
+
+/* Botones del summary */
+.checkoutBtn {
+  width: 100%;
+  background: var(--accent);
+  color: var(--bg);
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.2s, transform 0.2s;
+  font-family: var(--font-body);
+}
+.checkoutBtn:hover { background: var(--accent2); transform: translateY(-1px); }
+
+.continueLink {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+  color: var(--text-dim);
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.continueLink:hover { color: var(--text); }
+
+/* Estado vacío */
+.emptyBox {
+  text-align: center;
+  padding: 120px 24px;
+  color: var(--text-dim);
+}
+.emptyIcon { font-size: 48px; margin-bottom: 16px; opacity: 0.5; }
+.emptyBox h3 { font-size: 20px; margin-bottom: 8px; color: var(--text); }
